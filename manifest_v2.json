@@ -3,7 +3,7 @@
     "id": "com.watch.dic",
     "restype": "quick_app",
     "name": "腕上词典",
-    "description": "最强离线词典，即装即用，不需要手机——腕上词典：小米手环/手表上的离线英汉词典，抬手就能查，不用联网。收录 2 万英文词头、4 万中文词组，支持英汉互查、模糊纠错、变形反查、收藏与历史；安装包约 2MB，适配手环 9/10、手表 S3/S4 等。升级3.3.0前请先卸载旧版，因为包名统一，旧数据无法迁移。大词库版词库内单词数量是4倍、抢先测试版请加 QQ 群 ，请点页面内的链接跳转。",
+    "description": "最强免费离线词典，即装即用，不需要手机——腕上词典：小米手环/手表上的离线英汉词典，抬手就能查，不用联网。收录 2 万英文词头、4 万中文词组，支持英汉互查、模糊纠错、变形反查、收藏与历史；安装包约 2MB，适配手环 9/10、手表 S3/S4 等。升级3.3.0前请先卸载旧版，因为包名统一，旧数据无法迁移。大词库版词库内单词数量是4倍、抢先测试版请加 QQ 群 ，请点页面内的链接跳转。",
     "preview": [
       "media/xiaomi_band_pro-2026-08-18-10-51-27.png",
       "media/xiaomi_band-2026-08-18-11-04-42.png",
@@ -37,10 +37,14 @@
   ],
   "downloads": {
     "xmb10nfc": {
-      "version": "3.3.3",
-      "file_name": "downloads/w212-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w212-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -52,13 +56,13 @@
       ]
     },
     "xmb9": {
-      "version": "3.3.3",
-      "file_name": "downloads/w192-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w192-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
         {
           "version": "3.3.3",
-          "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新\n推荐更新"
         },
         {
           "version": "3.3.0",
@@ -67,10 +71,14 @@
       ]
     },
     "xmb9p": {
-      "version": "3.3.3",
-      "file_name": "downloads/w336-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w336-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -82,10 +90,14 @@
       ]
     },
     "xmws4": {
-      "version": "3.3.3",
-      "file_name": "downloads/w466-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w466-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -97,10 +109,14 @@
       ]
     },
     "xmrw5": {
-      "version": "3.3.3",
-      "file_name": "downloads/w432-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w432-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -112,10 +128,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "3.3.3",
-      "file_name": "downloads/w432-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w432-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -127,10 +147,14 @@
       ]
     },
     "xmb10p": {
-      "version": "3.3.3",
-      "file_name": "downloads/w336-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w336-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -142,10 +166,14 @@
       ]
     },
     "xmb11": {
-      "version": "3.3.3",
-      "file_name": "downloads/w212-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w212-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -157,10 +185,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "3.3.3",
-      "file_name": "downloads/w212-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w212-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -172,10 +204,14 @@
       ]
     },
     "xmws441": {
-      "version": "3.3.3",
-      "file_name": "downloads/w466-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w466-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -187,10 +223,14 @@
       ]
     },
     "xmrw6": {
-      "version": "3.3.3",
-      "file_name": "downloads/w432-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w432-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -202,10 +242,14 @@
       ]
     },
     "xmb10": {
-      "version": "3.3.3",
-      "file_name": "downloads/w212-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w212-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -217,10 +261,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "3.3.3",
-      "file_name": "downloads/w466-lite-3.3.3.rpk",
-      "versionCode": 14,
+      "version": "3.3.4",
+      "file_name": "downloads/w466-lite-3.3.4.rpk",
+      "versionCode": 15,
       "updatelogs": [
+        {
+          "version": "3.3.4",
+          "content": "3.3.4｜2026年12月11日\n\n-修复小米手环11搜索页崩溃\n-提升搜索速度\n-提升版本号\n推荐更新"
+        },
         {
           "version": "3.3.3",
           "content": "3.3.3｜2026年11月27日\n\n-提升各机型翻页速度\n-提升软件启动速度\n-减少内存占用\n推荐更新"
@@ -232,5 +280,11 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "3.3.4",
+      "strategy": "prompt",
+      "reason": "修复了小米手环10搜索页容易崩溃，提升搜索速度，建议更新"
+    }
+  }
 }
