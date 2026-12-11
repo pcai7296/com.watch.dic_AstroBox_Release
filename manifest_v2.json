@@ -280,11 +280,5 @@
       ]
     }
   },
-  "ext": {
-    "forceUpdate": {
-      "version": "3.3.4",
-      "strategy": "prompt",
-      "reason": "修复了小米手环10搜索页容易崩溃，提升搜索速度，建议更新"
-    }
-  }
+  "ext": {}
 }
